@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Мой сайт — Валерий Дворянчиков</title>
+  <meta name="description" content="Простой сайт про мои проекты по орбитам и обоям. Пишите в Telegram." />
+  <!-- Open Graph для предпросмотра в мессенджерах -->
+  <meta property="og:title" content="Валерий Дворянчиков — орбитальные обои" />
+  <meta property="og:description" content="Генератор обоев и ежедневные карточки о спутниках. Поддержка в Telegram." />
+  <meta property="og:type" content="website" />
+  <style>
+    body{font-family:Inter,system-ui,Segoe UI,Arial;display:flex;min-height:100vh;margin:0;
+         align-items:center;justify-content:center;background:#0f1720;color:#e6eef8}
+    .card{max-width:720px;padding:28px;border-radius:12px;background:linear-gradient(180deg,#071023 0%, #0b1830 100%);
+          box-shadow:0 10px 30px rgba(2,6,23,.6);text-align:center}
+    h1{margin:0 0 8px 0;font-size:22px}
+    p{margin:0 0 18px 0;color:#bcd3ee}
+    .btn{display:inline-block;padding:12px 18px;border-radius:10px;background:#0ea5a1;color:#021018;
+         text-decoration:none;font-weight:600;margin:6px}
+    .muted{font-size:13px;color:#8aa6c8;margin-top:12px}
+    a.small{color:#9ad7ff;text-decoration:none}
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Валерий Дворянчиков</h1>
+    <p>Привет — это мой сайт. Здесь будут генераторы обоев и инструменты по орбитам. Пишите в Telegram.</p>
+
+    <a class="btn" href="https://t.me/NebulaNomad21" target="_blank" rel="noopener noreferrer">Написать в Telegram</a>
+
+    <div class="muted">Сайт сделан: Валерий Дворянчиков. © <span id="year"></span></div>
+  </div>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
